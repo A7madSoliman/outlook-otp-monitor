@@ -4,7 +4,9 @@ A lightweight desktop utility with a modern flat Dark/Light UI for monitoring Ou
 
 Built with **Python standard library `tkinter` / `ttk`** (zero heavy UI frameworks) and minimal dependencies (`requests`, `certifi`).
 
-![Outlook OTP & Link Monitor — Dark Mode](docs/screenshot-dark.png)
+| Dark Mode | Light Mode |
+| :---: | :---: |
+| ![Outlook OTP & Link Monitor — Dark Mode](docs/screenshot-dark.png) | ![Outlook OTP & Link Monitor — Light Mode](docs/screenshot-light.png) |
 
 ## Features
 
