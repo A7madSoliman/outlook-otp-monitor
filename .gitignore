@@ -3,6 +3,8 @@ accounts.txt
 accounts.txt.tmp
 *test*.txt
 selftest_result.txt
+ui_settings.json
+ui_settings.json.tmp
 
 # Diagnostic logs
 *.log

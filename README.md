@@ -1,14 +1,14 @@
 # Outlook OTP & Link Monitor
 
-A lightweight, classic-UI desktop utility for monitoring Outlook / Hotmail / Live mailboxes locally and automatically extracting & copying incoming OTP codes and verification links.
+A lightweight desktop utility with a modern flat Dark/Light UI for monitoring Outlook / Hotmail / Live mailboxes locally and automatically extracting & copying incoming OTP codes and verification links.
 
 Built with **Python standard library `tkinter` / `ttk`** (zero heavy UI frameworks) and minimal dependencies (`requests`, `certifi`).
 
-![Outlook OTP & Link Monitor](docs/screenshot.png)
+![Outlook OTP & Link Monitor — Dark Mode](docs/screenshot-dark.png)
 
 ## Features
 
-- **Classic Native UI**: Crisp, resizable `tkinter` + `ttk` interface (`vista` on Windows, `clam` fallback) with zero animations or bloat.
+- **Modern Flat Native UI (Dark & Light Themes)**: Crisp, resizable `tkinter` + `ttk` interface with a live **Dark & Light theme toggle** (persisted locally in `ui_settings.json`), Windows native dark titlebar support, and zero heavy UI framework bloat.
 - **Multi-Protocol Auto-Discovery**: Automatically connects via `GRAPH -> REST -> EWS -> IMAP -> POP3`.
 - **Microsoft OAuth2 Token Rotation**: Automatically refreshes tokens across `consumers`, `common`, and `login.live.com` endpoints, and atomically persists rotated `refresh_token` values back to `accounts.txt`.
 - **Fast-Fail Dead Token Detection**: If all 3 base endpoints explicitly reject the `refresh_token` / `assertion` itself, setup aborts immediately instead of issuing 15 redundant scope-fallback requests.
@@ -27,9 +27,10 @@ outlook-otp-monitor/
 │   ├── fetchers.py        # Mail fetchers: GRAPH -> REST -> EWS -> IMAP -> POP3
 │   ├── extractor.py       # OTP code & verification link extraction/ranking
 │   ├── storage.py         # Frozen-safe paths, atomic saves, redacted debug.log
-│   └── ui.py              # Classic stdlib tkinter/ttk desktop interface
+│   └── ui.py              # Modern flat tkinter/ttk UI with Dark/Light themes
 ├── tests/
-│   └── test_core.py       # stdlib unittest suite
+│   ├── test_core.py       # Core logic unit tests (parser, oauth, extractor, storage)
+│   └── test_ui.py         # UI & theme persistence unit tests
 ├── accounts.example.txt   # Safe placeholder template
 ├── build.ps1              # Portable Windows .exe build script (PyInstaller)
 ├── requirements.txt       # Minimal runtime dependencies (requests, certifi)
