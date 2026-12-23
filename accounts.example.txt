@@ -1,0 +1,12 @@
+# Outlook OTP & Link Monitor — Example Accounts File
+# Copy this file to accounts.txt and replace the placeholder values with your own.
+# Lines starting with '#' and blank lines are ignored.
+#
+# Strict 4-part format (recommended):
+#   email:password_placeholder:refresh_token:client_id_uuid
+# Strict 5-part format (with optional secondary email):
+#   email:password_placeholder:refresh_token:client_id_uuid:alias@example.com
+# Legacy delimiter formats (|, ;, ----, tabs, or 2+ spaces) are also supported.
+
+alice@outlook.example:UNUSED_PASSWORD:EXAMPLE_REFRESH_TOKEN_PLACEHOLDER_REPLACE_ME_0001:00000000-0000-0000-0000-000000000000
+bob@hotmail.example:UNUSED_PASSWORD:EXAMPLE_REFRESH_TOKEN_PLACEHOLDER_REPLACE_ME_0002:00000000-0000-0000-0000-000000000000:bob.alias@example.com
